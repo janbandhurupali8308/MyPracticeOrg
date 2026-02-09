@@ -2,7 +2,7 @@ public class AccountTriggerHandler {
     public static void setAddress(List<Account> newAccounts){
         System.debug('In Code--->');
         if(!newAccounts.isEmpty()){
-            System.debug('In Code');
+            System.debug('In Code-->');
             for(Account accRec : newAccounts){
                 System.debug('In Code');
                 System.debug('In Code');
